@@ -19,7 +19,10 @@ class Fan:
         return self.__color
     
     def set_speed(self, speed):
-        self.__speed = int(speed)
+        if speed in (self.slow, self.medium, self.fast):
+            self.__speed = int(speed)
+        else:
+            print("Invalid speed value. 1 for slow, 2 for medium, 3 for fast.")
     def set_on(self, on):
         self.__on = bool(on)
     def set_radius(self, radius):
