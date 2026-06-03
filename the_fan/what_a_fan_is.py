@@ -22,13 +22,16 @@ class Fan:
         if speed in (self.slow, self.medium, self.fast):
             self.__speed = int(speed)
         else:
-            print("Invalid speed value. Speed not changed. Set value to self.slow, self.medium, or self.fast.")
+            print("Invalid speed value. Speed set to default. Set value to self.slow, self.medium, or self.fast.")
     def set_on(self, on):
         if on in (True, False):
             self.__on = bool(on)
         else:
-            print("Invalid on value. On not changed. Set value to True or False.")
+            print("Invalid on value. On status set to default. Set value to True or False.")
     def set_radius(self, radius):
-        self.__radius = float(radius)
+        if radius > 0:
+            self.__radius = float(radius)
+        else:
+            print("Invalid radius value. Radius set to default. Set value to a positive number.")
     def set_color(self, color):
         self.__color = str(color)
