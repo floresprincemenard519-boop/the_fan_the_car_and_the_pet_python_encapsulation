@@ -8,6 +8,6 @@ if __name__ == "__main__":
 
     print(f"Current speed: {honda_nsx.get_speed()} km/h")
 
-    for _ in range(5):
+    for breaks in range(5):
         honda_nsx.brake()
         print(f"Current speed: {honda_nsx.get_speed()} km/h")
