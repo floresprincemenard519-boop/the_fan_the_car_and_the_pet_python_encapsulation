@@ -2,10 +2,14 @@ from what_a_pet_is import Pet
 
 if __name__ == "__main__":
     my_pet = Pet()
-    name = input("What is your pet's name? ")
-    animal = input("What type of animal is your pet? ")
-    age = input("How old is your pet? ")
+
+    print("welcome to veterinary clinic! Please enter your pet's information below.\n")
+    name = input("What is your pet's name? \n").title()
+    animal = input("What type of animal is your pet? \n").title()
+    age = input("How old is your pet? \n").strip()
+
     my_pet.set_name(name)
     my_pet.set_animal_type(animal)
     my_pet.set_age(age)
-    print(f"Your pet's name is {my_pet.get_name()}, it is a {my_pet.get_animal_type()} and it is {my_pet.get_age()} years old.")
+
+    print(f"Your pet's name is {my_pet.get_name()}, it is a {my_pet.get_animal_type()} and it is {my_pet.get_age()} years old.\n")
