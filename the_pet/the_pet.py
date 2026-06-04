@@ -6,7 +6,12 @@ if __name__ == "__main__":
     print("welcome to veterinary clinic! Please enter your pet's information below.\n")
     name = input("What is your pet's name? \n").title()
     animal = input("What type of animal is your pet? \n").title()
-    age = input("How old is your pet? \n").strip()
+    while True:
+        age = input("How old is your pet? \n").strip()
+        if age.isdigit():
+            break
+        else:
+            print("Please enter a valid integer for your pet's age.")
 
     my_pet.set_name(name)
     my_pet.set_animal_type(animal)
