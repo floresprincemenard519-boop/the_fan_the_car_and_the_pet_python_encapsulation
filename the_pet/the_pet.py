@@ -10,6 +10,10 @@ if __name__ == "__main__":
         age = input("How old is your pet? \n").strip()
         if age.isdigit():
             break
+        elif age == "":
+            print("Age cannot be empty. Please enter a valid integer for your pet's age.")
+        elif int(age) < 0 or int(age) == 0:
+            print("Age cannot be negative or zero. Please enter a valid integer for your pet's age.")
         else:
             print("Please enter a valid integer for your pet's age.")
 
