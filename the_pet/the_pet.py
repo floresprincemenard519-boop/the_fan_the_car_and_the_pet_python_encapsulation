@@ -7,15 +7,17 @@ if __name__ == "__main__":
     name = input("What is your pet's name? \n").title()
     animal = input("What type of animal is your pet? \n").title()
     while True:
-        age = input("How old is your pet? \n").strip()
-        if age.isdigit():
-            break
-        elif age == "":
-            print("Age cannot be empty. Please enter a valid integer for your pet's age.")
-        elif int(age) < 0 or int(age) == 0:
-            print("Age cannot be negative or zero. Please enter a valid integer for your pet's age.")
-        else:
-            print("Please enter a valid integer for your pet's age.")
+        try:
+            age = input("How old is your pet? \n").strip()
+            if age == "":
+                print("Age cannot be empty. Please enter a valid integer for your pet's age.\n")
+            elif int(age) < 0 or int(age) == 0:
+                print("Age cannot be negative or zero. Please enter a valid integer for your pet's age.\n")
+            else:
+                age = int(age)
+                break
+        except ValueError:
+            print("Invalid input. Please enter a valid integer for your pet's age.\n")
 
     my_pet.set_name(name)
     my_pet.set_animal_type(animal)
