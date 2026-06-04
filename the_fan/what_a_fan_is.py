@@ -58,6 +58,8 @@ class Fan:
                 print("Invalid radius value. Radius set to default. Set value to a positive number.")
         except ValueError:
             print("Invalid radius value. Radius set to default. Set value to a number.")
+        except Exception as error:
+            print(f"An error occurred: {error}. Radius set to default. Set value to a number.")
 
     def set_color(self, color):
         try:
