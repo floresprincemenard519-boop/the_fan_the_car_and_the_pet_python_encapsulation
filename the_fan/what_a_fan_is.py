@@ -10,17 +10,33 @@ class Fan:
         self.__color = str(color)
 
     def get_speed(self):
-        return self.__speed
-    
+        try:
+            return self.__speed
+        except AttributeError:
+            print("Speed is not set")
+            return None
+        
     def get_on(self):
-        return self.__on
-    
+        try:
+            return self.__on
+        except AttributeError:
+            print("On status is not set")
+            return None
+
     def get_radius(self):
-        return self.__radius
-    
+        try:
+            return self.__radius
+        except AttributeError:
+            print("Radius is not set")
+            return None
+
     def get_color(self):
-        return self.__color
-    
+        try:
+            return self.__color
+        except AttributeError:
+            print("Color is not set")
+            return None
+
     def set_speed(self, speed):
         if speed in (self.slow, self.medium, self.fast):
             self.__speed = int(speed)
