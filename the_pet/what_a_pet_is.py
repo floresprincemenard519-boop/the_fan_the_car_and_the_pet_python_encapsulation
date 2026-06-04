@@ -1,7 +1,7 @@
 class Pet:
-    def __init__(self, name = None, animal = None, age = 0):
+    def __init__(self, name = None, animal_type = None, age = 0):
         self.__name = name
-        self.__animal = animal
+        self.__animal_type = animal_type
         try:
             self.__age = int(age)
         except (ValueError, TypeError):
@@ -10,8 +10,8 @@ class Pet:
     def set_name(self, name):
         self.__name = name
 
-    def set_animal_type(self, animal):
-        self.__animal = animal
+    def set_animal_type(self, animal_type):
+        self.__animal_type = animal_type
 
     def set_age(self, age):
         self.__age = int(age)
@@ -20,8 +20,8 @@ class Pet:
         return self.__name
     
     def get_animal_type(self):
-        return self.__animal    
-    
+        return self.__animal_type
+
     def get_age(self):
         try:
             return self.__age
