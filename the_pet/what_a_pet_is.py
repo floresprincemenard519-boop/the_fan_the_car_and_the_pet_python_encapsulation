@@ -14,7 +14,10 @@ class Pet:
         self.__animal = animal
 
     def set_age(self, age):
-        self.__age = age
+        try:
+            self.__age = int(age)
+        except (ValueError, TypeError):
+            print("Age must be a valid integer\n")
 
     def get_name(self):
         return self.__name
