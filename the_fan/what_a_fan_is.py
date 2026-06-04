@@ -66,3 +66,5 @@ class Fan:
             self.__color = str(color)
         except ValueError:
             print("Invalid color value. Color set to default. Set value to a string.")
+        except Exception as error:
+            print(f"An error occurred: {error}. Color set to default. Set value to a string.")
